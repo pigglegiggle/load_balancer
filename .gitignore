@@ -1,0 +1,13 @@
+# Binaries
+lb
+backends-server
+
+# Build output
+*.exe
+*.out
+
+# Go workspace
+go.sum
+
+# macOS
+.DS_Store
